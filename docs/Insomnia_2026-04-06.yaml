@@ -1,0 +1,290 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My first collection
+meta:
+  id: wrk_d72293c00ca342ecbe52e7b021177277
+  created: 1774888281738
+  modified: 1774888281738
+  description: ""
+collection:
+  - name: "Produtos "
+    meta:
+      id: fld_63a7ce2b21094c01859e1fde5a088084
+      created: 1775156298994
+      modified: 1775156298994
+      sortKey: -1775156298995
+      description: ""
+    children:
+      - url: localhost:8080/produtos
+        name: Criar Produtos
+        meta:
+          id: req_fe7c62db7fa04a85b13080b4d8f89eb0
+          created: 1774888281788
+          modified: 1775478525377
+          isPrivate: false
+          description: ""
+          sortKey: -1775156331386
+        method: POST
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "2"
+              description: ""
+              disabled: false
+            - name: nomeProduto
+              value: bola
+              description: ""
+              disabled: false
+            - name: valorProduto
+              value: "100"
+              description: ""
+              disabled: false
+            - name: image
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\42656363810\Downloads\download (2).jpg
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/produtos
+        name: Atualizar Produtos
+        meta:
+          id: req_b5385c1352e64ccdaa70ca6726d81c60
+          created: 1774892274472
+          modified: 1775480052605
+          isPrivate: false
+          description: ""
+          sortKey: -1775156331486
+        method: PUT
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: nome
+              value: Bola
+              description: ""
+              disabled: false
+            - name: valor
+              value: "140"
+              description: ""
+              disabled: false
+            - name: idCategoria
+              value: "2"
+              description: ""
+              disabled: false
+            - name: image
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\42656363810\Downloads\download (3).jpg
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/produtos
+        name: Ver Produtos
+        meta:
+          id: req_06c165b8629e4bfbb5d6c7ce8540e1bf
+          created: 1775477495071
+          modified: 1775479475076
+          isPrivate: false
+          description: ""
+          sortKey: -1775477495071
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/produtos/2
+        name: Deletar Produtos
+        meta:
+          id: req_5825b80a173d43689e78619076271301
+          created: 1775477499530
+          modified: 1775480446857
+          isPrivate: false
+          description: ""
+          sortKey: -1775477499530
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: categorias
+    meta:
+      id: fld_5db3436e8f3a44bd947f5849622829c5
+      created: 1775156306513
+      modified: 1775156306513
+      sortKey: -1775156306513
+      description: ""
+    children:
+      - url: localhost:8080/categorias
+        name: Criar Categoria
+        meta:
+          id: req_835d561081d34e4d844b858a686db7e8
+          created: 1775473452347
+          modified: 1775475788308
+          isPrivate: false
+          description: ""
+          sortKey: -1775473452347
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "Chuteiras",
+              "descricao": "Produtos esportivos"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/categorias
+        name: Ver Categoria
+        meta:
+          id: req_253aeeb535b0449388687cd1a8794e5b
+          created: 1775475796160
+          modified: 1775475851127
+          isPrivate: false
+          description: ""
+          sortKey: -1775475796160
+        method: GET
+        body:
+          mimeType: multipart/form-data
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/categorias
+        name: Atualizar Categoria
+        meta:
+          id: req_8ea8d55438434f2ebc3464c2f57d7668
+          created: 1775475853969
+          modified: 1775477534397
+          isPrivate: false
+          description: ""
+          sortKey: -1775475853969
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "bola",
+              "descricao": "Nova Descrição"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/categorias/1
+        name: Deletar Categoria
+        meta:
+          id: req_da1798ee71004c61be740011229dba6b
+          created: 1775477453025
+          modified: 1775477518052
+          isPrivate: false
+          description: ""
+          sortKey: -1775477453025
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_1c4b3ed8cbf88f974e741bc17275ce8603cb9145
+    created: 1774888281759
+    modified: 1774888281759
+environments:
+  name: Base Environment
+  meta:
+    id: env_1c4b3ed8cbf88f974e741bc17275ce8603cb9145
+    created: 1774888281749
+    modified: 1774888281749
+    isPrivate: false
