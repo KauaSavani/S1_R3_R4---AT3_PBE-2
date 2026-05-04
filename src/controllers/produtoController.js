@@ -1,5 +1,5 @@
 import { Produto } from "../models/produto.js";
-import produtosRepository from "../repositories/ProdutoRepository.js";
+import produtosRepository from "../repositories/produtoRepository.js";
 
 const produtosController = {
 
